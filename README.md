@@ -4,7 +4,7 @@
 </p>
 
 
-![My card name](https://cardivo.vercel.app/api?name=SHANIB-XD%20&description=WELCOME+TO+MY+PROFILE&image=https://image2url.com/images/1758129878562-1cf07dfc-a2e4-478c-9845-6c66969b7c4f.jpg?v=4&backgroundColor=%23e4f2f6&instagram=shanib.xd&github=shanibxd&)
+![My card name](https://cardivo.vercel.app/api?name=SHANIB-XD&description=WELCOME+TO+MY+PROFILE&image=https%3A%2F%2Fimage2url.com%2Fimages%2F1758129878562-1cf07dfc-a2e4-478c-9845-6c66969b7c4f.jpg&backgroundColor=%23e4f2f6&instagram=shanib.xd&github=shanibxd)
 
 
 🔗 [Instagram](https://www.instagram.com/shanib.xd) | [GitHub](https://github.com/shanibxd)
@@ -93,7 +93,7 @@
 
 </p>
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=shanibxd&theme=tokyo-night) <br>
+![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=shanibxd&theme=tokyo-night) <br>
 
 <p><a href="https://www.buymeacoffee.com/shanibxd"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="shanibxd" /></a></p><br><br>
 
